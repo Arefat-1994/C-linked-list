@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\EDP\linkdlist\linkdlist\bin\Debug\net10.0\linkdlist.exe
+C:\Users\User\Desktop\EDP\linkdlist\linkdlist\bin\Debug\net10.0\linkdlist.deps.json
+C:\Users\User\Desktop\EDP\linkdlist\linkdlist\bin\Debug\net10.0\linkdlist.runtimeconfig.json
+C:\Users\User\Desktop\EDP\linkdlist\linkdlist\bin\Debug\net10.0\linkdlist.dll
+C:\Users\User\Desktop\EDP\linkdlist\linkdlist\bin\Debug\net10.0\linkdlist.pdb
+C:\Users\User\Desktop\EDP\linkdlist\linkdlist\obj\Debug\net10.0\linkdlist.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\EDP\linkdlist\linkdlist\obj\Debug\net10.0\linkdlist.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\EDP\linkdlist\linkdlist\obj\Debug\net10.0\linkdlist.AssemblyInfo.cs
+C:\Users\User\Desktop\EDP\linkdlist\linkdlist\obj\Debug\net10.0\linkdlist.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\EDP\linkdlist\linkdlist\obj\Debug\net10.0\linkdlist.dll
+C:\Users\User\Desktop\EDP\linkdlist\linkdlist\obj\Debug\net10.0\refint\linkdlist.dll
+C:\Users\User\Desktop\EDP\linkdlist\linkdlist\obj\Debug\net10.0\linkdlist.pdb
+C:\Users\User\Desktop\EDP\linkdlist\linkdlist\obj\Debug\net10.0\linkdlist.genruntimeconfig.cache
+C:\Users\User\Desktop\EDP\linkdlist\linkdlist\obj\Debug\net10.0\ref\linkdlist.dll
